@@ -6,9 +6,9 @@ Retrieval Systems · Agent Evaluation · Industrial AI · FinTech
 AI systems earn trust through measurement. I build retrieval, agent, and document systems with explicit evaluation — benchmarks, hidden tests, and reproducible evidence — so quality is demonstrated, not asserted.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dashboard-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/dashboard-light.svg">
-  <img alt="Contribution dashboard: 228 contributions in the last year" src="./assets/dashboard-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dashboard-dark.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/dashboard-light.svg?v=2">
+  <img alt="Contribution dashboard: 228 contributions in the last year" src="./assets/dashboard-light.svg?v=2">
 </picture>
 
 <picture>
