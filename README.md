@@ -1,16 +1,29 @@
-## Hi there 👋
+# Sina Mohammadhosseinzadeh
 
-<!--
-**sinahosseinzadeh97/sinahosseinzadeh97** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Forward Deployed Engineer · Founding Engineer · Applied AI Engineer**
 
-Here are some ideas to get you started:
+📍 Turin, Italy
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 Politecnico di Torino — expected March 2027
+
+## Selected Work
+
+- [Arshta](https://arshta.com)
+- Patente Farsi
+- AgentOps
+- PA DocBench
+- LogiTrack
+- Haystack Solr PR #4443
+
+## Stack
+
+Python · FastAPI · TypeScript · React · Next.js · PostgreSQL · RAG · OCR · Docker · Cloudflare
+
+## Experience
+
+- Bogari Agency (2023)
+
+## Contact
+
+- LinkedIn
+- Email: [sinahosseinzadeh20@gmail.com](mailto:sinahosseinzadeh20@gmail.com)
